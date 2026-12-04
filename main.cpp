@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void count_bits() {
     unsigned int n = 0b10110101u;
     int bits = 0;
@@ -27,26 +21,16 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 extern "C" int still_prism();
-extern "C" void vivid_willow();
-extern "C" void cobalt_maple();
-extern "C" void lunar_vale();
-extern "C" void lunar_beacon();
+extern "C" void cobalt_fjord();
+extern "C" void frost_meadow();
+extern "C" void hidden_boulder();
 
 int main() {
-    text_length();
     count_bits();
     reverse_digits();
-    sum_squares();
-    vivid_willow();
-    cobalt_maple();
-    lunar_vale();
-    lunar_beacon();
+    cobalt_fjord();
+    frost_meadow();
+    hidden_boulder();
     return still_prism();
 }
